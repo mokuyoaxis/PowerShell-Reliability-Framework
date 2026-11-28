@@ -1,10 +1,35 @@
-# PowerShell Reliability Framework (PRF)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/iris-anniversary-1128-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/iris-anniversary-1128.svg">
+    <img src="docs/assets/iris-anniversary-1128.svg" width="72" height="72" alt="11.28 commemorative mark (M and iris)">
+  </picture>
+</p>
 
-> Reliable PowerShell generation for AI agents — AI Agent Infrastructure / Windows Automation Reliability Layer
->
-> v0.1.0 Skill Package (Part I of the planning proposal: Skill-based Reliability Layer)
+<h1 align="center">PowerShell Reliability Framework (PRF)</h1>
 
-[中文说明](docs/README.zh-CN.md)
+<p align="center">
+  <sub>11.28 commemorative day · 2026-11-28</sub>
+</p>
+
+<p align="center">
+  Reliable PowerShell generation for AI agents<br>
+  <sub>AI Agent Infrastructure / Windows Automation Reliability Layer</sub>
+</p>
+
+<p align="center">
+  <sub>v0.1.0 Skill Package (Part I of the planning proposal: Skill-based Reliability Layer)</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mokuyoaxis/PowerShell-Reliability-Framework/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/mokuyoaxis/PowerShell-Reliability-Framework/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/code-MIT-blue.svg"></a>
+  <a href="LICENSE-DATA"><img alt="CC-BY-4.0 License" src="https://img.shields.io/badge/data-CC--BY--4.0-lightgrey.svg"></a>
+</p>
+
+<p align="center">
+  <a href="docs/README.zh-CN.md">中文说明</a>
+</p>
 
 PRF is not a tutorial, not a code generator, and not a Copilot prompt. It is a
 **reliability layer** for AI coding agents: any agent that supports Agent Skills
@@ -42,6 +67,7 @@ PowerShell-Reliability-Framework/
 │   └── rule-selftest.py            # detector-vs-snippet consistency gate (L1)
 ├── .github/workflows/ci.yml        # CI gates (macOS-first lane)
 └── docs/
+    ├── assets/                     # 11.28 commemorative mark
     ├── README.zh-CN.md             # 简体中文说明
     └── testing-plan.md             # testing & evaluation plan (A/B protocol)
 ```
